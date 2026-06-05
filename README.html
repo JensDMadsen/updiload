@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>README.md</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="madsenupdi-updiload---high-speed-updi-programmer">MadsenUPDI (updiload) - High Speed UPDI Programmer</h1>
+<p><strong>updiload V0.9</strong> – A reliable and robust UPDI programmer for ATTINY, ATMEGA, AVR-Dx, and AVR-EA microcontrollers.</p>
+<p>Developed by <strong>Jens D. Madsen</strong>.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li>Supports up to <strong>1.5 Mbaud</strong> with CH340G (750 kbaud for devices without external crystal)</li>
+<li>Programs all ATTINY, ATMEGA, AVR-Dx, and AVR-EA devices</li>
+<li>Erases protected devices with <code>-EA</code> (even if fuse 5 is programmed to zero)</li>
+<li>Supports Flash, EEPROM, and USERROW programming</li>
+<li>USERROW programming works even on protected chips (with automatic size detection)</li>
+<li>Fuse and lock bit programming</li>
+<li>Robust operation even when the target chip is transmitting on USART</li>
+<li>Very simple hardware: Only one resistor or none</li>
+<li>Supports automatic switching between USART and UPDI mode (recommended: 2 diodes + 4 resistors)</li>
+<li>Supports I8HEX, I16HEX and I32HEX files</li>
+<li>Available for Windows and Linux</li>
+</ul>
+<h2 id="download">Download</h2>
+<p><strong><a href="UPDILOAD_V09.zip">Download UPDILOAD_V09.zip</a></strong></p>
+<h2 id="file-verification-sha256">File Verification (SHA256)</h2>
+<p>To ensure you have the original files, please verify the checksums:</p>
+<p><strong>updiload.exe</strong>:</p>
+<pre><code>7d9dd0154847b9183631b9ac5c18a5a58d3d94aa30613d96be7f948398583ba9
+</code></pre>
+<p><strong>UPDILOAD_V09.zip</strong>:</p>
+<pre><code>9e88c4b18a9b3131513331fa922218077e251a8d8342b0f3a170b693c960d6da
+</code></pre>
+<p><strong>How to verify:</strong></p>
+<p><strong>Windows (PowerShell):</strong></p>
+<pre class=" language-powershell"><code class="prism  language-powershell">Get<span class="token operator">-</span>FileHash UPDILOAD_V09<span class="token punctuation">.</span>zip <span class="token operator">-</span>Algorithm SHA256
+Get<span class="token operator">-</span>FileHash updiload<span class="token punctuation">.</span>exe <span class="token operator">-</span>Algorithm SHA256
+</code></pre>
+<p><strong>Linux / macOS:</strong></p>
+<pre class=" language-bash"><code class="prism  language-bash">sha256sum UPDILOAD_V09.zip
+sha256sum updiload.exe
+</code></pre>
+<h2 id="usage">Usage</h2>
+<p>Run <code>updiload.exe -h</code> for the full help screen.</p>
+<h2 id="installation">Installation</h2>
+<p>Detailed installation instructions for <strong>MCUdude’s MegaCoreX</strong> and <strong>Spence Konde’s DxCore</strong> are available in <strong><a href="UPDILOAD_V09/ReadMe.txt">ReadMe.txt</a></strong> inside the ZIP file.</p>
+<p><strong>Note:</strong> Use the standalone <code>updiload.exe</code> for EEPROM, USERROW, protected chip erase, fuse programming, etc.</p>
+<h3 id="old-windows-systems-xp--32-bit">Old Windows Systems (XP / 32-bit)</h3>
+<p>If <code>updiload.exe</code> complains about missing DLLs (<code>libgcc_s_dw2-1.dll</code> or <code>libstdc++-6.dll</code>), you can download them from:</p>
+<ul>
+<li><a href="https://www.dll-files.com/libgcc_s_dw2-1.dll.html">libgcc_s_dw2-1.dll</a></li>
+<li><a href="https://www.dll-files.com/libstdc++-6.dll.html">libstdc+±6.dll</a></li>
+</ul>
+<h2 id="antivirus-notice">Antivirus Notice</h2>
+<p>Windows Defender and other antivirus programs may flag unsigned <code>.exe</code> files. This program contains <strong>no malware</strong>. Always verify with the SHA256 hashes above.</p>
+<h2 id="license">License</h2>
+<p>This project is licensed under the <strong>MIT License</strong>.<br>
+See the <a href="LICENSE"><code>LICENSE</code></a> file for full details.</p>
+<h2 id="contact">Contact</h2>
+<p>If you have any questions, feedback, or need further assistance, feel free to <a href="https://www.arduino.one/contact.html">Contact Me</a> through my online form.</p>
+<p>Thank you for visiting this repository!</p>
+</div>
+</body>
+
+</html>
